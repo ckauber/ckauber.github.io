@@ -28,6 +28,15 @@ li { margin-bottom:1rem; color:var(--soft); }
 .ride:hover span, .ride:focus-visible span { animation:run 1.1s cubic-bezier(.5,0,.3,1) infinite alternate; }
 @keyframes run { to { left:calc(100% - 7px); } }
 
+/* Work history: a bar down the left with a circle at each year */
+.timeline div { position:relative; padding-left:2rem; }
+.timeline div::before { content:""; position:absolute; left:6px; top:.825em; bottom:calc(-1.4rem - .825em); width:3px; border-radius:2px; background:var(--line); }
+.timeline div:last-child::before { display:none; }
+.timeline div::after { content:""; position:absolute; left:0; top:calc(.825em - 7.5px); box-sizing:border-box; width:15px; height:15px; border-radius:50%; background:var(--page); border:3px solid var(--head); }
+.timeline strong { display:flex; align-items:center; gap:.55rem; }
+.timeline img { flex:none; width:1.5rem; height:1.5rem; object-fit:contain; }
+.timeline .wordmark { width:auto; height:1.15rem; }
+
 @media (max-width:520px) { dl div { grid-template-columns:1fr; margin-bottom:1.35rem; } }
 @media (prefers-reduced-motion:reduce) { .ride span { animation:none !important; } }
 
