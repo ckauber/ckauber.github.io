@@ -1,5 +1,4 @@
 :root { --page:#faf8fd; --etch:#ded3ef; --ink:#17131f; --soft:#574f66; --line:#cbbfe0; --link:#5a2ca8; --head:#c23b5e; --spark:#0b9fd0; }
-@media (prefers-color-scheme:dark) { :root { --page:#14153a; --etch:#262a63; --ink:#f0eefb; --soft:#c3c5ea; --line:#54466c; --link:#c3a4ff; --head:#ff93a8; --spark:#7fe3ff; } }
 * { box-sizing:border-box; }
 body { margin:0; color:var(--ink); font:400 1.1875rem/1.65 Figtree,system-ui,sans-serif; position:relative; min-height:100vh; }
 /* Map contours that turn into circuit traces, drawn just darker than the page */
